@@ -1,0 +1,22 @@
+services:
+  frontend-public:
+    image: slada/dcef:main
+    restart: always
+    ports:
+      - "0.0.0.0:21011:21011"
+    volumes:
+      - /mnt/HDDs/Backup/discord-archive/exports/public:/dcef/exports
+      - dcef_cache_public:/dcef/cache
+
+  frontend-nam-internal:
+    image: slada/dcef:main
+    restart: always
+    ports:
+      - "0.0.0.0:21012:21011"
+    volumes:
+      - /mnt/HDDs/Backup/discord-archive/exports/nam-internal:/dcef/exports
+      - dcef_cache_internal:/dcef/cache
+
+volumes:
+  dcef_cache_public:
+  dcef_cache_internal:

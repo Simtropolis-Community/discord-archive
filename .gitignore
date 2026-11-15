@@ -1,0 +1,4 @@
+.env
+/exports
+/DCE-CLI
+*.xlsx
