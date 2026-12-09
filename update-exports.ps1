@@ -5,7 +5,7 @@ param(
     [string]$ExportsDir
 )
 
-. (Join-Path $PSScriptRoot "Read-EnvFile.ps1")
+. (Join-Path $PSScriptRoot "read-env.ps1")
 $envFile = Join-Path $PSScriptRoot ".env"
 $config = Read-EnvFile -Path $envFile
 
