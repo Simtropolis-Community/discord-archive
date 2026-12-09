@@ -11,9 +11,8 @@ Token= [discord bot token]
 CliPath= [path to DCE CLI exe]
 
 # Required for update-docker.ps1
-ShhHost= [server_user@server_address]
+SshHost= [server_user@server_address]
 KeyPath= [path for ssh key file]
-ComposeDir= [path to docker mount on server]
 ```
 
-
+`update-docker.ps1` restarts the existing `discord-frontend-public-1` and `discord-frontend-nam-internal-1` containers over SSH; it does not require a compose file on the server.
